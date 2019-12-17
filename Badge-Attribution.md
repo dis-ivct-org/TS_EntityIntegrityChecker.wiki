@@ -1,0 +1,3 @@
+When the three tests have granted a pass, the badge "TS_EntityIntegrityChecker" is given to the SuT, ending the test. If a single of the test cases is a fail, either by not discovering the right number of entities (ID Fail), two entities not having the same type (Type Fail) or being in two different locations (Spatial Fail), then the test is considered a Fail and the badge is not granted.
+
+At this time the test does not link directly to a NATO Interoperability badge or specific NATO Interoperability Requirements.  This link is coming and will be sorted out as the NATO Interoperability Badge Database is updated.
