@@ -9,7 +9,10 @@ gradlew install
 
 The same steps then need to be performed for the Models & Encoders project, available at https://github.com/dis-ivct-org/Models-Encoders
 
-Make sure your gradle file points to the correct path for open-dis libraries.
+Make sure your gradle file points to the correct path for open-dis libraries in TS_EntityIntegrityChecker/TS_DisBaseEntityIntegrityChecker/TS_DisBaseEntityIntegrityChecker.gradle and TS_EntityIntegrityChecker/DisEntitySut/DisEntitySut.gradle :
+
+compile files ("\\YOUR_PATH_HERE\\openDis\\open-dis_4.16.jar")
+compile files ("\\YOUR_PATH_HERE\\openDis\\dis-enums_1.1.jar")
 
 You can then build the TestSuite itself, as the necessary dependencies are now installed. In the TestSuite folder:
 gradlew build
